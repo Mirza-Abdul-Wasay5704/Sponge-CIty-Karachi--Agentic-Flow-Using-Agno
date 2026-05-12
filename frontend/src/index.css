@@ -1,0 +1,94 @@
+:root {
+  --primary: #00f3ff;
+  --primary-glow: #00f3ff80;
+  --accent-hot: #ff006e;
+  --accent-glow: #ff006e60;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --critical: #dc2626;
+  
+  --bg-void: #0a0e1a;
+  --bg-deep: #0f1622;
+  --bg-card: #141a2e;
+  --bg-hover: #1a2540;
+  
+  --text-bright: #ffffff;
+  --text-primary: #e2e8f0;
+  --text-secondary: #a8b5c8;
+  --text-muted: #7a8598;
+  
+  --border-glow: rgba(0, 243, 255, 0.2);
+  --border: #1e293b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background: radial-gradient(circle at 20% 50%, rgba(0, 243, 255, 0.05) 0%, transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(255, 0, 110, 0.03) 0%, transparent 50%),
+              linear-gradient(135deg, var(--bg-void) 0%, var(--bg-deep) 100%);
+  color: var(--text-primary);
+}
+
+body {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: 3.5rem;
+  line-height: 1;
+  font-weight: 800;
+}
+
+h2 {
+  font-size: 1.4rem;
+}
+
+h3 {
+  font-size: 1.05rem;
+}
+
+code, pre, [class*="mono"] {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 243, 255, 0.3);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 243, 255, 0.5);
+}
+
+

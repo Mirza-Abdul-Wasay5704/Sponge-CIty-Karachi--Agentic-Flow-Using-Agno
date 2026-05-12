@@ -1,0 +1,100 @@
+.interventions {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.05) 0%, rgba(20, 26, 46, 0.8) 100%);
+  border: 1px solid var(--border-glow);
+  border-left: 3px solid var(--success);
+  border-radius: 16px;
+  padding: 32px;
+  position: relative;
+}
+
+.interventions::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--success), transparent);
+  opacity: 0.4;
+  border-radius: 16px 16px 0 0;
+}
+
+.interventions h2 {
+  margin: 0 0 24px 0;
+  font-size: 1.3rem;
+  color: var(--success);
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+}
+
+.interventions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.interventions-list li {
+  background: rgba(16, 185, 129, 0.08);
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid rgba(16, 185, 129, 0.15);
+  color: var(--text-secondary);
+  line-height: 1.7;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  padding-left: 40px;
+}
+
+.interventions-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--success);
+  font-weight: 800;
+  font-size: 1.2em;
+}
+
+.interventions-list li::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.05) 0%, transparent 100%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.interventions-list li:hover {
+  transform: translateX(4px);
+  background: rgba(16, 185, 129, 0.12);
+  border-color: var(--success);
+  box-shadow: 0 0 16px rgba(16, 185, 129, 0.15);
+}
+
+.interventions-list li:hover::after {
+  opacity: 1;
+}
+
+.no-interventions {
+  color: var(--text-muted);
+  font-style: italic;
+  margin: 14px 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .interventions {
+    padding: 24px;
+  }
+
+  .interventions-list li {
+    padding: 16px;
+    padding-left: 36px;
+  }
+}
+
